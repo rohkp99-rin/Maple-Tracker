@@ -1,4 +1,4 @@
-````markdown
+
 <!-- 헤더 배너 -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,100:EF4444&height=180&section=header&text=Maple%20Tracker&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=메이플스토리%20경매장%20시세%20등록%20및%20비교%20대시보드&descAlignY=70&descSize=16" width="100%" />
@@ -139,4 +139,4 @@ python manage.py runserver
 \<div align="center">
 &#x20; \<sub>Maple-Tracker · Personal Project\</sub>
 \</div>
-\`\`\`
+
