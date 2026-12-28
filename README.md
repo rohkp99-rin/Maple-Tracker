@@ -56,11 +56,11 @@
 
 | 아이템 등록 | 시세 등록 (단가 자동 계산) |
 | :---: | :---: |
-| <img src="images/a.jpg" alt="아이템 등록 화면" width="100%" /> | <img src="images/a.jpg" alt="시세 등록 화면" width="100%" /> |
+| <img src="images/maple04.png" alt="아이템 등록 화면" width="100%" /> | <img src="images/maple02.png" alt="시세 등록 화면" width="100%" /> |
 
 | 개인 시세 대시보드 (3×3 슬롯) | 경매장 거래 기록소 |
 | :---: | :---: |
-| <img src="images/a.jpg" alt="개인 시세 대시보드" width="100%" /> | <img src="images/a.jpg" alt="경매장 거래 기록소" width="100%" /> |
+| <img src="images/maple03.png" alt="개인 시세 대시보드" width="100%" /> | <img src="images/maple01.png" alt="경매장 거래 기록소" width="100%" /> |
 
 ---
 
